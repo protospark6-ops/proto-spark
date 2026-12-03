@@ -7,7 +7,6 @@ const pageSize = 24
 const projectLogoUrl = new URL('proto-spark-logo.svg', document.baseURI).href
 const instagramProfile = 'https://www.instagram.com/proto_spark_/'
 const instagramMessages = 'https://ig.me/m/proto_spark_'
-const whatsappOrders = 'https://wa.me/916374575512'
 
 function App() {
   const [department, setDepartment] = useState('All projects')
@@ -140,7 +139,7 @@ function App() {
         </section>
       </main>
 
-      <footer id="footer"><a className="brand footer-brand" href="#top"><img className="brand-mark" src={projectLogoUrl} alt="" /><span>proto<span className="brand-spark">spark</span><i>.</i></span></a><div className="contact-links"><a href={instagramProfile} target="_blank" rel="noreferrer"><Instagram size={15} /> Follow @proto_spark_</a><a href={instagramMessages} target="_blank" rel="noreferrer"><MessageCircle size={15} /> Order by Instagram DM</a><a href={whatsappOrders} target="_blank" rel="noreferrer"><MessageCircle size={15} /> WhatsApp 6374575512</a></div><span className="footer-note">MADE FOR STUDENT BUILDERS · 2026</span></footer>
+      <footer id="footer"><a className="brand footer-brand" href="#top"><img className="brand-mark" src={projectLogoUrl} alt="" /><span>proto<span className="brand-spark">spark</span><i>.</i></span></a><div className="contact-links"><a href={instagramProfile} target="_blank" rel="noreferrer"><Instagram size={15} /> Follow @proto_spark_</a><a href={instagramMessages} target="_blank" rel="noreferrer"><MessageCircle size={15} /> Order by Instagram DM</a></div><span className="footer-note">MADE FOR STUDENT BUILDERS · 2026</span></footer>
 
       {selectedProject && <div className="modal-backdrop" onClick={() => setSelectedProject(null)} role="presentation">
         <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onClick={(event) => event.stopPropagation()}>

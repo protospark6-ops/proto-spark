@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devasharma0523-source.github.io/proto-spark/sitemap.xml
+Sitemap: https://protospark6-ops.github.io/proto-spark/sitemap.xml
