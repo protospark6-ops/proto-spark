@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Proto Spark maker logo</title>
+  <circle cx="400" cy="400" r="399" fill="#fff"/>
+  <defs><path id="word-arc" d="M 104 391 A 310 310 0 0 1 696 391"/></defs>
+  <text fill="#4a0908" font-family="cursive" font-size="91" font-style="italic" font-weight="600" letter-spacing="3">
+    <textPath href="#word-arc" startOffset="50%" text-anchor="middle">proto spark</textPath>
+  </text>
+  <path d="M198 653a203 203 0 0 1 404 0" fill="none" stroke="#171717" stroke-width="12"/>
+  <path d="M198 653h404m-377 13h350" fill="none" stroke="#171717" stroke-width="8" stroke-linecap="round"/>
+  <path d="M292 636c-28-14-36-43-25-76l23-70c10-29 26-44 53-49l45-9 30 27-9 52-28 45c-8 26-6 55 6 79l-95 1Z" fill="#111" stroke="#111" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M345 455c-2-29 13-57 43-69 27-11 60 3 71 30 11 28 1 57-21 75l-32 19-45-19-16-36Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M365 400c4-26 27-46 56-46 27 0 51 18 58 43l-8 26-15-13-5-24-12 21-45 8-29 18-10-33Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M390 383c19-20 49-24 72-9l25 18-10 26-30-10-30-3-31 16-14-14 18-24Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M438 430c10 8 20 9 31 8l-11 16-18 2m-30-25 16 6m-36-5 10 5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M305 493c23-15 51-18 80-8 18 6 29 18 46 32l43 28c10 7 11 20 2 28-8 7-19 6-29 0l-50-26-26 49-77-4 4-99Z" fill="#111" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M338 535c28 4 48 18 66 40l34 39c8 9 7 22-2 29-9 7-21 5-29-3l-43-39-45-16m136-61 36 23c10 6 13 18 6 27-7 9-19 11-29 4l-36-23" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M284 601c25 15 56 19 90 14 29-4 48 3 60 20l-7 18H280c-16 0-22-12-16-25l20-27Z" fill="#111" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M333 480c14 5 24 16 28 31m-54 4c17 3 30 13 39 28m-62-8c14 6 24 15 30 28m35-84 16 6m-27 21 15 7m-28 14 15 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M461 607h105v36H450c-13 0-18-15-8-23l19-13Z" fill="#111" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M477 606v-40h40v40m-33-30h26m-26 10h26m-26 10h26m-11-31v-72c0-14 10-24 22-24 13 0 22 10 22 23v12h-20" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m475 567 43-82m-50 86 43-82m-28 75 4 21m44-67 17-5" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M425 568c13 2 24 9 32 19m-20-27 14 9m-17 1 13 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M229 457l-17 22m61-120-20 17m303-20 19 19m-10 92 18 16M310 344l-8 20m194-30 13 20m-91-49v17m-124 126 20-7m241 39 18 8" fill="none" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+</svg>
